@@ -1,0 +1,51 @@
+{
+  "name": "logflow",
+  "version": "0.1.0",
+  "description": "Open-source dev tool that generates human-friendly, AI-powered changelogs from work-tracker data",
+  "main": "dist/index.js",
+  "bin": {
+    "logflow": "./bin/run"
+  },
+  "type": "module",
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "vitest",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src/**/*.{ts,md,json}"
+  },
+  "keywords": [
+    "changelog",
+    "ai",
+    "github",
+    "gitlab",
+    "linear",
+    "jira",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Logflow Team",
+  "homepage": "https://logflow.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UmarKhan19/logflow.git"
+  },
+  "dependencies": {
+    "@oclif/core": "^4.0.0",
+    "@octokit/rest": "^21.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
